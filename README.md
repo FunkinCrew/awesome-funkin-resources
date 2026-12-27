@@ -91,6 +91,7 @@ Unsure what to contribute? Check out the `good first issue` [tagged GitHub issue
 - [Waveform Free](https://www.tracktion.com/products/waveform-free) - The free version of Waveform Pro that has plenty of features for music creation. Available for Windows, macOS, and Linux (Ubuntu).
 - [Cakewalk by Bandlab](https://www.bandlab.com/products/cakewalk) - Formerly Cakewalk Sonar, this DAW was purchased by Bandlab and became free to the public. Available for Windows only.
 - [Caustic 3](https://singlecellsoftware.com/caustic) - Simple tool inspired by rack-mount synthesizers, somewhat limited features but easy to grasp. Intended for mobile but free version is available for Windows and macOS.
+- [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free zero-login browser 8-track synth, drum machine, and chord groovebox with 96 presets and instant MIDI export for sketching rhythm tracks and melodies.
 
 ### Chromatic Scale Guides
 
